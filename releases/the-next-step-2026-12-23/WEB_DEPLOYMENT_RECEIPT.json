@@ -1,0 +1,75 @@
+{
+  "attached": [
+    {
+      "id": "8286dd9191704d1e8f426d18ad88f504",
+      "pattern": "player.purposejoy.org/*",
+      "script": "purposejoy-next-step-release",
+      "request_limit_fail_open": false
+    },
+    {
+      "id": "c8e29eb918f9467a976f6698511eba20",
+      "pattern": "purposejoy.org/*",
+      "script": "purposejoy-next-step-release",
+      "request_limit_fail_open": false
+    }
+  ],
+  "originalRoutesPreserved": [
+    {
+      "id": "60d9639d68a84e0585c069a54910795a",
+      "pattern": "purposejoy.org/events/*",
+      "script": "purposejoy-social-links",
+      "request_limit_fail_open": true
+    },
+    {
+      "id": "c11d4b8323024cdbad76c861f1225a31",
+      "pattern": "purposejoy.org/go/*",
+      "script": "purposejoy-social-links",
+      "request_limit_fail_open": true
+    },
+    {
+      "id": "add74dc2451d440bb2e9d2459e0138db",
+      "pattern": "purposejoy.org/from/*",
+      "script": "purposejoy-social-links",
+      "request_limit_fail_open": true
+    }
+  ],
+  "worker": "purposejoy-next-step-release",
+  "workerVersion": "04a5e8c5ef92499c9fd7753e0a282290",
+  "status": "published_and_verified",
+  "zoneId": "92e8b3cf8ab677538204497ab972e8ab",
+  "rollback": [
+    {
+      "method": "DELETE",
+      "path": "/zones/92e8b3cf8ab677538204497ab972e8ab/workers/routes/8286dd9191704d1e8f426d18ad88f504"
+    },
+    {
+      "method": "DELETE",
+      "path": "/zones/92e8b3cf8ab677538204497ab972e8ab/workers/routes/c8e29eb918f9467a976f6698511eba20"
+    },
+    {
+      "method": "PATCH",
+      "path": "/zones/92e8b3cf8ab677538204497ab972e8ab/dns_records/de062622a2c040f342262bdd4f06921a",
+      "body": {
+        "proxied": false
+      }
+    }
+  ],
+  "urls": {
+    "release": "https://purposejoy.org/releases/the-next-step/",
+    "homepage": "https://purposejoy.org/",
+    "player": "https://player.purposejoy.org/",
+    "song": "https://player.purposejoy.org/song/the-next-step/"
+  },
+  "playerDnsChange": {
+    "id": "de062622a2c040f342262bdd4f06921a",
+    "target": "purposejoy-player-v4.pages.dev",
+    "beforeProxied": false,
+    "afterProxied": true,
+    "otherFieldsPreserved": true
+  },
+  "nativeIosPublicationVerified": false,
+  "youtubePublished": false,
+  "nativeSocialPostsPublished": false,
+  "verification": "Live_Web_Verification.json",
+  "temporaryTransferCleanup": "Temporary_Transfer_Cleanup.json"
+}

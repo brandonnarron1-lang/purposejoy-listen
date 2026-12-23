@@ -1,0 +1,93 @@
+{
+  "complete": true,
+  "allAvailablePassed": true,
+  "sourceWavSha256": "0dc59d83ad1cb718c9bfff502f86db6c2998f4b76246defa7712f0715928ff56",
+  "method": "Three six-second decoded windows per final video; compare with matching original WAV samples, allowing +/-100ms lag search.",
+  "interpretation": "AAC is lossy. High correlation with unchanged gain and zero beginning/middle/end lag verifies source, gain and clock preservation; it is not bit-exact AAC/WAV identity.",
+  "thresholds": {
+    "minimum_correlation": 0.98,
+    "maximum_absolute_gain_db": 0.2,
+    "maximum_absolute_lag_ms": 2,
+    "maximum_drift_ms": 2
+  },
+  "videos": [
+    {
+      "filename": "The_Next_Step_PurposeJoy_Cinematic_v1_1080p.mp4",
+      "file_sha256": "9d3d677c7b6c18d9389120bc4f75dfdb310425b1667a5d8b336868d1e21844ae",
+      "file_size_bytes": 172996101,
+      "source_start_s": 0.0,
+      "requested_source_duration_s": 240.0,
+      "audio_duration_s": 240.0,
+      "minimum_correlation": 0.99984133,
+      "mean_gain_db": -0.00909,
+      "maximum_absolute_lag_ms": 0.0,
+      "beginning_to_end_drift_ms": 0.0,
+      "passed": true
+    },
+    {
+      "filename": "The_Next_Step_PurposeJoy_iPhone_Share_v1_720p.mp4",
+      "file_sha256": "0bda24e173e1b2867f8ef84c4738cd4ae0f181a0b6e1f60f017c8d95d30e1740",
+      "file_size_bytes": 26859005,
+      "source_start_s": 0.0,
+      "requested_source_duration_s": 240.0,
+      "audio_duration_s": 240.0,
+      "minimum_correlation": 0.99795481,
+      "mean_gain_db": -0.00454,
+      "maximum_absolute_lag_ms": 0.0,
+      "beginning_to_end_drift_ms": 0.0,
+      "passed": true
+    },
+    {
+      "filename": "The_Next_Step_PurposeJoy_Short_01_Chorus_1080x1920.mp4",
+      "file_sha256": "415af226e227b386c1fd9222ef5aaf21a159e26bf85b4961887c1fe6da88d14a",
+      "file_size_bytes": 25928683,
+      "source_start_s": 43.15,
+      "requested_source_duration_s": 34.15,
+      "audio_duration_s": 34.15,
+      "minimum_correlation": 0.99968047,
+      "mean_gain_db": -0.02241,
+      "maximum_absolute_lag_ms": 0.0,
+      "beginning_to_end_drift_ms": 0.0,
+      "passed": true
+    },
+    {
+      "filename": "The_Next_Step_PurposeJoy_Short_02_One_Step_1080x1920.mp4",
+      "file_sha256": "261682c6deba194e72838fcbbd3f4075614249a66485d6d35e5406f1da3b181d",
+      "file_size_bytes": 16757426,
+      "source_start_s": 80.85,
+      "requested_source_duration_s": 29.150000000000006,
+      "audio_duration_s": 29.15,
+      "minimum_correlation": 0.99957585,
+      "mean_gain_db": -0.02407,
+      "maximum_absolute_lag_ms": 0.0,
+      "beginning_to_end_drift_ms": 0.0,
+      "passed": true
+    },
+    {
+      "filename": "The_Next_Step_PurposeJoy_Short_03_Prayer_1080x1920.mp4",
+      "file_sha256": "2b068bbf19c4863a8678bd2c204d0724262d19823e5aaab64db322fd16e2453c",
+      "file_size_bytes": 16041797,
+      "source_start_s": 146.8,
+      "requested_source_duration_s": 29.299999999999983,
+      "audio_duration_s": 29.3,
+      "minimum_correlation": 0.9993552,
+      "mean_gain_db": -0.04215,
+      "maximum_absolute_lag_ms": 0.0,
+      "beginning_to_end_drift_ms": 0.0,
+      "passed": true
+    },
+    {
+      "filename": "The_Next_Step_PurposeJoy_Short_04_Courage_1080x1920.mp4",
+      "file_sha256": "49325ced220956fec1c04780fd74a1ca1fe1bad4b58ab3159a6cca006abb16fb",
+      "file_size_bytes": 16916681,
+      "source_start_s": 204.28,
+      "requested_source_duration_s": 35.72,
+      "audio_duration_s": 35.72,
+      "minimum_correlation": 0.99938129,
+      "mean_gain_db": -0.02192,
+      "maximum_absolute_lag_ms": 0.0,
+      "beginning_to_end_drift_ms": 0.0,
+      "passed": true
+    }
+  ]
+}

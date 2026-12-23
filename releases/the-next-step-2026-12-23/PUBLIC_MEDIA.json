@@ -1,0 +1,91 @@
+{
+  "releaseId": "the-next-step",
+  "version": 1,
+  "recordingDurationSeconds": 240,
+  "sourceWavSha256": "0dc59d83ad1cb718c9bfff502f86db6c2998f4b76246defa7712f0715928ff56",
+  "credit": "With Mike Eatmon · PurposeJoy",
+  "disclosure": "AI-assisted music and vocals.",
+  "assets": [
+    {
+      "label": "Listening AAC",
+      "kind": "audio",
+      "url": "https://media.purposejoy.org/audio/the-next-step-1770cd7088ce.m4a",
+      "bytes": 7779003,
+      "sha256": "1770cd7088ced87d9d1dfc3bccced91502438a0f36c45fc53411d4ef64068cf9",
+      "verified": true,
+      "verification": "exact-upload-receipt-sha256"
+    },
+    {
+      "label": "Listening MP3",
+      "kind": "audio",
+      "url": "https://media.purposejoy.org/audio/the-next-step-bd0d4810c686.mp3",
+      "bytes": 9602204,
+      "sha256": "bd0d4810c686f562a42431dad334f5f985f41cb458ac90bd9263a95504e0da2c",
+      "verified": true,
+      "verification": "exact-upload-receipt-sha256"
+    },
+    {
+      "label": "Cinematic film",
+      "kind": "video",
+      "url": "https://media.purposejoy.org/videos/releases/the-next-step-9d3d677c7b6c.mp4",
+      "bytes": 172996101,
+      "sha256": "9d3d677c7b6c18d9389120bc4f75dfdb310425b1667a5d8b336868d1e21844ae",
+      "verified": true,
+      "verification": "native-streaming-sha256"
+    },
+    {
+      "label": "Short_01_Chorus",
+      "kind": "video",
+      "url": "https://media.purposejoy.org/videos/releases/the-next-step-short-01-415af226e227.mp4",
+      "bytes": 25928683,
+      "sha256": "415af226e227b386c1fd9222ef5aaf21a159e26bf85b4961887c1fe6da88d14a",
+      "verified": true,
+      "verification": "native-streaming-sha256"
+    },
+    {
+      "label": "Short_02_One_Step",
+      "kind": "video",
+      "url": "https://media.purposejoy.org/videos/releases/the-next-step-short-02-261682c6deba.mp4",
+      "bytes": 16757426,
+      "sha256": "261682c6deba194e72838fcbbd3f4075614249a66485d6d35e5406f1da3b181d",
+      "verified": true,
+      "verification": "native-streaming-sha256"
+    },
+    {
+      "label": "Short_03_Prayer",
+      "kind": "video",
+      "url": "https://media.purposejoy.org/videos/releases/the-next-step-short-03-2b068bbf19c4.mp4",
+      "bytes": 16041797,
+      "sha256": "2b068bbf19c4863a8678bd2c204d0724262d19823e5aaab64db322fd16e2453c",
+      "verified": true,
+      "verification": "native-streaming-sha256"
+    },
+    {
+      "label": "Short_04_Courage",
+      "kind": "video",
+      "url": "https://media.purposejoy.org/videos/releases/the-next-step-short-04-49325ced2209.mp4",
+      "bytes": 16916681,
+      "sha256": "49325ced220956fec1c04780fd74a1ca1fe1bad4b58ab3159a6cca006abb16fb",
+      "verified": true,
+      "verification": "native-streaming-sha256"
+    },
+    {
+      "label": "cover-a043f1c7d678.png",
+      "kind": "artwork",
+      "url": "https://media.purposejoy.org/art/the-next-step/cover-a043f1c7d678.png",
+      "bytes": 2411153,
+      "sha256": "a043f1c7d6780f6e7d4ae623f5e104cc6c0e50d86eee79d04ede5d3c04d4f158",
+      "verified": true,
+      "verification": "full-r2-read-sha256"
+    },
+    {
+      "label": "thumbnail-f3d34dadcc19.jpg",
+      "kind": "artwork",
+      "url": "https://media.purposejoy.org/art/the-next-step/thumbnail-f3d34dadcc19.jpg",
+      "bytes": 450120,
+      "sha256": "f3d34dadcc198e9e6d345968981118db198adb378c8e94b285f624dd48fce175",
+      "verified": true,
+      "verification": "full-r2-read-sha256"
+    }
+  ]
+}

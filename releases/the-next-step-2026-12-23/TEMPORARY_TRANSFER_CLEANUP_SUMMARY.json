@@ -1,0 +1,77 @@
+{
+  "complete": true,
+  "deletedStagingObjectCount": 117,
+  "terminalInstancesBeforeCleanup": [
+    {
+      "id": "short-04-native-49325ced2209",
+      "status": "complete"
+    },
+    {
+      "id": "short-03-native-2b068bbf19c4",
+      "status": "complete"
+    },
+    {
+      "id": "short-02-native-261682c6deba",
+      "status": "complete"
+    },
+    {
+      "id": "short-01-native-415af226e227",
+      "status": "complete"
+    },
+    {
+      "id": "film-native-9d3d677c7b6c",
+      "status": "complete"
+    },
+    {
+      "id": "native-probe-m4a-1770cd7088ce",
+      "status": "complete"
+    },
+    {
+      "id": "film-9d3d677c7b6c",
+      "status": "errored"
+    },
+    {
+      "id": "mp3-bd0d4810c686",
+      "status": "complete"
+    },
+    {
+      "id": "m4a-1770cd7088ce",
+      "status": "complete"
+    }
+  ],
+  "deletedTemporaryWorker": "purposejoy-next-step-transfer",
+  "deletedTemporaryWorkflow": "purposejoy-next-step-transfer",
+  "productionOverlayPreserved": "purposejoy-next-step-release",
+  "finalObjectChecks": [
+    {
+      "key": "audio/the-next-step-1770cd7088ce.m4a",
+      "sizePreserved": true
+    },
+    {
+      "key": "audio/the-next-step-bd0d4810c686.mp3",
+      "sizePreserved": true
+    },
+    {
+      "key": "videos/releases/the-next-step-9d3d677c7b6c.mp4",
+      "sizePreserved": true
+    },
+    {
+      "key": "videos/releases/the-next-step-short-01-415af226e227.mp4",
+      "sizePreserved": true
+    },
+    {
+      "key": "videos/releases/the-next-step-short-02-261682c6deba.mp4",
+      "sizePreserved": true
+    },
+    {
+      "key": "videos/releases/the-next-step-short-03-2b068bbf19c4.mp4",
+      "sizePreserved": true
+    },
+    {
+      "key": "videos/releases/the-next-step-short-04-49325ced2209.mp4",
+      "sizePreserved": true
+    }
+  ],
+  "localCodeManifestsReceiptsPreserved": true,
+  "removalVerifiedByReadback": true
+}

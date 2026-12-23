@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0",
+  "release_title": "The Next Step",
+  "public_credit": "With Mike Eatmon",
+  "brand": "PurposeJoy",
+  "queue_kind": "local_handoff_only",
+  "submitted": false,
+  "publication_status": "unsubmitted_auth_blocked",
+  "requested_visibility": "public",
+  "schedule": null,
+  "account_authentication": "Publishing authentication is blocked in the current session. Verify or renew the existing intended PurposeJoy account before native submission; no native post is claimed.",
+  "mac_resume": "~/Desktop/Agent_Comms/PROJECT_RESUME.md",
+  "mac_project": "~/Desktop/purposejoy-listen",
+  "existing_youtube_uploader_note": "The documented existing Mac uploader verifies @PurposeJoy and creates private uploads. Public publication must be completed through its supported authenticated workflow or YouTube Studio; retain both upload and public-publication receipts.",
+  "targets": {
+    "youtube_shorts": {
+      "handle": "@PurposeJoy",
+      "url": "https://www.youtube.com/@PurposeJoy"
+    },
+    "instagram_reels": {
+      "handle": "@purposejoyofficial",
+      "url": "https://purposejoy.org/go/instagram"
+    },
+    "facebook_reels": {
+      "handle": "PurposeJoyOfficial",
+      "url": "https://purposejoy.org/go/facebook"
+    },
+    "tiktok": {
+      "handle": "@purposejoy51",
+      "url": "https://purposejoy.org/go/tiktok-purposejoy51"
+    }
+  },
+  "jobs": [
+    {
+      "job_id": "the-next-step-short-01-chorus-415af226e227",
+      "clip_id": "Short_01_Chorus",
+      "requested_visibility": "public",
+      "submitted": false,
+      "status": "unsubmitted_auth_blocked",
+      "destinations": [
+        "youtube_shorts",
+        "instagram_reels",
+        "facebook_reels",
+        "tiktok"
+      ],
+      "source_file": "exports/The_Next_Step_PurposeJoy_Short_01_Chorus_1080x1920.mp4",
+      "mac_approved_path": "INGEST/shorts/approved/The_Next_Step_Short_01_Chorus.mp4",
+      "source_sha256": "415af226e227b386c1fd9222ef5aaf21a159e26bf85b4961887c1fe6da88d14a",
+      "source_size_bytes": 25928683,
+      "verified_storage_url": "https://media.purposejoy.org/videos/releases/the-next-step-short-01-415af226e227.mp4",
+      "planned_storage_url": "https://media.purposejoy.org/videos/releases/the-next-step-short-01-415af226e227.mp4",
+      "source_range_s": [
+        43.15,
+        77.3
+      ],
+      "title": "You don't have to see the whole road | The Next Step",
+      "caption": "You may only see one step. This chorus is a reminder that grace and mercy can give you courage to take it.\n\nThe Next Step · With Mike Eatmon\nFull song: https://player.purposejoy.org/song/the-next-step/\nAI-assisted music and vocals.\n\n#TheNextStep #PurposeJoy #ChristianMusic\n\nStock footage: BaldasaridStock, hnkcreation and Magnific. Designed by Magnific — https://www.magnific.com\nAdditional footage: Paulo Renato, Goksa Janko and Florian Delée, via Pexels — https://www.pexels.com",
+      "youtube_fields": {
+        "status.containsSyntheticMedia": true,
+        "status.selfDeclaredMadeForKids": false,
+        "snippet.categoryId": "10",
+        "snippet.defaultLanguage": "en"
+      },
+      "required_stock_credit": "Stock footage: BaldasaridStock, hnkcreation and Magnific. Designed by Magnific — https://www.magnific.com",
+      "platform_receipts": [],
+      "storage_verification_receipt": "PUBLIC_MEDIA.json",
+      "library_delivery_filename": "The_Next_Step_Short_01_Chorus.mp4"
+    },
+    {
+      "job_id": "the-next-step-short-02-one-step-261682c6deba",
+      "clip_id": "Short_02_One_Step",
+      "requested_visibility": "public",
+      "submitted": false,
+      "status": "unsubmitted_auth_blocked",
+      "destinations": [
+        "youtube_shorts",
+        "instagram_reels",
+        "facebook_reels",
+        "tiktok"
+      ],
+      "source_file": "exports/The_Next_Step_PurposeJoy_Short_02_One_Step_1080x1920.mp4",
+      "mac_approved_path": "INGEST/shorts/approved/The_Next_Step_Short_02_One_Step.mp4",
+      "source_sha256": "261682c6deba194e72838fcbbd3f4075614249a66485d6d35e5406f1da3b181d",
+      "source_size_bytes": 16757426,
+      "verified_storage_url": "https://media.purposejoy.org/videos/releases/the-next-step-short-02-261682c6deba.mp4",
+      "planned_storage_url": "https://media.purposejoy.org/videos/releases/the-next-step-short-02-261682c6deba.mp4",
+      "source_range_s": [
+        80.85,
+        110
+      ],
+      "title": "One step at a time | The Next Step · PurposeJoy",
+      "caption": "We don't always know the why. We can still bring the next choice to God and trust Him one step at a time.\n\nThe Next Step · With Mike Eatmon\nFull song: https://player.purposejoy.org/song/the-next-step/\nAI-assisted music and vocals.\n\n#TheNextStep #PurposeJoy #Faith\n\nStock footage: Magnific. Designed by Magnific — https://www.magnific.com\nAdditional footage: Tima Miroshnichenko, Luis Quintero, Alex Moliski and Florian Delée, via Pexels — https://www.pexels.com",
+      "youtube_fields": {
+        "status.containsSyntheticMedia": true,
+        "status.selfDeclaredMadeForKids": false,
+        "snippet.categoryId": "10",
+        "snippet.defaultLanguage": "en"
+      },
+      "required_stock_credit": "Stock footage: Magnific. Designed by Magnific — https://www.magnific.com",
+      "platform_receipts": [],
+      "storage_verification_receipt": "PUBLIC_MEDIA.json",
+      "library_delivery_filename": "The_Next_Step_Short_02_One_Step.mp4"
+    },
+    {
+      "job_id": "the-next-step-short-03-prayer-2b068bbf19c4",
+      "clip_id": "Short_03_Prayer",
+      "requested_visibility": "public",
+      "submitted": false,
+      "status": "unsubmitted_auth_blocked",
+      "destinations": [
+        "youtube_shorts",
+        "instagram_reels",
+        "facebook_reels",
+        "tiktok"
+      ],
+      "source_file": "exports/The_Next_Step_PurposeJoy_Short_03_Prayer_1080x1920.mp4",
+      "mac_approved_path": "INGEST/shorts/approved/The_Next_Step_Short_03_Prayer.mp4",
+      "source_sha256": "2b068bbf19c4863a8678bd2c204d0724262d19823e5aaab64db322fd16e2453c",
+      "source_size_bytes": 16041797,
+      "verified_storage_url": "https://media.purposejoy.org/videos/releases/the-next-step-short-03-2b068bbf19c4.mp4",
+      "planned_storage_url": "https://media.purposejoy.org/videos/releases/the-next-step-short-03-2b068bbf19c4.mp4",
+      "source_range_s": [
+        146.8,
+        176.1
+      ],
+      "title": "Help me trust Your next step | PurposeJoy",
+      "caption": "Your next step. Your way. Your plan. Your will.\n\nA simple prayer for the days when you don't know what comes next.\n\nThe Next Step · With Mike Eatmon\nListen: https://player.purposejoy.org/song/the-next-step/\nAI-assisted music and vocals.\n\n#TheNextStep #PurposeJoy #Prayer\n\nStock footage: Magnific. Designed by Magnific — https://www.magnific.com\nAdditional footage: Florian Delée, Tima Miroshnichenko and Bradley Mickna, via Pexels — https://www.pexels.com",
+      "youtube_fields": {
+        "status.containsSyntheticMedia": true,
+        "status.selfDeclaredMadeForKids": false,
+        "snippet.categoryId": "10",
+        "snippet.defaultLanguage": "en"
+      },
+      "required_stock_credit": "Stock footage: Magnific. Designed by Magnific — https://www.magnific.com",
+      "platform_receipts": [],
+      "storage_verification_receipt": "PUBLIC_MEDIA.json",
+      "library_delivery_filename": "The_Next_Step_Short_03_Prayer.mp4"
+    },
+    {
+      "job_id": "the-next-step-short-04-courage-49325ced2209",
+      "clip_id": "Short_04_Courage",
+      "requested_visibility": "public",
+      "submitted": false,
+      "status": "unsubmitted_auth_blocked",
+      "destinations": [
+        "youtube_shorts",
+        "instagram_reels",
+        "facebook_reels",
+        "tiktok"
+      ],
+      "source_file": "exports/The_Next_Step_PurposeJoy_Short_04_Courage_1080x1920.mp4",
+      "mac_approved_path": "INGEST/shorts/approved/The_Next_Step_Short_04_Courage.mp4",
+      "source_sha256": "49325ced220956fec1c04780fd74a1ca1fe1bad4b58ab3159a6cca006abb16fb",
+      "source_size_bytes": 16916681,
+      "verified_storage_url": "https://media.purposejoy.org/videos/releases/the-next-step-short-04-49325ced2209.mp4",
+      "planned_storage_url": "https://media.purposejoy.org/videos/releases/the-next-step-short-04-49325ced2209.mp4",
+      "source_range_s": [
+        204.28,
+        240
+      ],
+      "title": "Grace for the step ahead | The Next Step",
+      "caption": "You can be unsure of the road ahead and still take a faithful step. The final chorus of The Next Step is a prayer for that courage.\n\nWith Mike Eatmon · PurposeJoy\nFull song: https://player.purposejoy.org/song/the-next-step/\nAI-assisted music and vocals.\n\n#TheNextStep #PurposeJoy #ChristianMusic\n\nStock footage: Magnific. Designed by Magnific — https://www.magnific.com\nAdditional footage: Goksa Janko and Sergey Guk, via Pexels — https://www.pexels.com",
+      "youtube_fields": {
+        "status.containsSyntheticMedia": true,
+        "status.selfDeclaredMadeForKids": false,
+        "snippet.categoryId": "10",
+        "snippet.defaultLanguage": "en"
+      },
+      "required_stock_credit": "Stock footage: Magnific. Designed by Magnific — https://www.magnific.com",
+      "platform_receipts": [],
+      "storage_verification_receipt": "PUBLIC_MEDIA.json",
+      "library_delivery_filename": "The_Next_Step_Short_04_Courage.mp4"
+    }
+  ],
+  "receipt_policy": "Mark a job public only from an actual platform record and observed public URL. Transfer or private-upload completion alone is insufficient.",
+  "web_release_url": "https://purposejoy.org/releases/the-next-step/",
+  "web_song_url": "https://player.purposejoy.org/song/the-next-step/",
+  "observed_destination_readiness": {
+    "youtube": "PurposeJoy was absent from the authenticated account; no verified target channel or upload receipt.",
+    "metricool": {
+      "brand_id": 7899345,
+      "connected_networks": 0
+    },
+    "native_ios": "Catalog ingestion and build/release path unverified."
+  }
+}

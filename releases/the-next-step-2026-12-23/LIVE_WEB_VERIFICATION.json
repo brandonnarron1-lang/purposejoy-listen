@@ -1,0 +1,101 @@
+{
+  "status": "published_and_verified",
+  "allRequiredPassed": true,
+  "checks": [
+    {
+      "url": "https://purposejoy.org/",
+      "status": 200,
+      "release": "the-next-step-9d3d677c7b6c",
+      "contentType": "text/html; charset=utf-8",
+      "newReleasePresent": true
+    },
+    {
+      "url": "https://purposejoy.org/releases/the-next-step/",
+      "status": 200,
+      "release": "the-next-step-9d3d677c7b6c",
+      "contentType": "text/html; charset=utf-8",
+      "nativeVideoPlayers": 5,
+      "correctSectionLinks": true,
+      "shortCreditsVisible": true,
+      "squareCoverMobileFix": true
+    },
+    {
+      "url": "https://player.purposejoy.org/",
+      "status": 200,
+      "release": "the-next-step-9d3d677c7b6c",
+      "contentType": "text/html; charset=utf-8",
+      "newReleasePresent": true
+    },
+    {
+      "url": "https://player.purposejoy.org/song/the-next-step/",
+      "status": 200,
+      "release": "the-next-step-9d3d677c7b6c",
+      "contentType": "text/html; charset=utf-8",
+      "newReleasePresent": true
+    },
+    {
+      "url": "https://player.purposejoy.org/catalog.js?v=the-next-step-9d3d677c7b6c",
+      "status": 200,
+      "release": "the-next-step-9d3d677c7b6c",
+      "contentType": "application/javascript; charset=utf-8",
+      "counts": {
+        "originals": 21,
+        "musicVideos": 19,
+        "totalAudioSeconds": 5482
+      },
+      "featured": {
+        "videoId": "the-next-step-video",
+        "audioTrackId": "the-next-step"
+      },
+      "newFilmNoFakeYoutubeId": true,
+      "allPriorTrackIdsPreserved": true,
+      "allPriorVideoIdsPreserved": true
+    },
+    {
+      "url": "https://player.purposejoy.org/lyrics.json?v=the-next-step-9d3d677c7b6c",
+      "status": 200,
+      "release": "the-next-step-9d3d677c7b6c",
+      "contentType": "application/json; charset=utf-8",
+      "lyricCues": 48
+    },
+    {
+      "url": "https://player.purposejoy.org/.well-known/apple-app-site-association",
+      "status": 200,
+      "release": null,
+      "contentType": "application/json",
+      "association": {
+        "applinks": {
+          "details": [
+            {
+              "appIDs": [
+                "DJMQYDKYB9.org.purposejoy.listen"
+              ],
+              "components": [
+                {
+                  "/": "/song/*"
+                },
+                {
+                  "/": "/",
+                  "?": {
+                    "track": "*"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://player.purposejoy.org/app/iphone/",
+      "status": 200,
+      "release": null,
+      "contentType": "text/html; charset=utf-8"
+    }
+  ],
+  "mediaVerification": "Public_Media_Verification.json",
+  "shortsVerification": "R2_Shorts_Upload_Receipts.json",
+  "nativeIosPublicationVerified": false,
+  "youtubePublished": false,
+  "nativeSocialPostsPublished": false
+}
